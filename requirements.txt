@@ -18,34 +18,36 @@ aiosqlite==0.22.1
     # via paigram
 alembic==1.20.1
     # via paigram
-annotated-doc==0.0.5
+annotated-doc==0.0.7
     # via fastapi
 annotated-types==0.8.0
     # via pydantic
 anyio==4.16.0
     # via
+    #   fastapi
     #   httpx
+    #   httpx2
     #   starlette
     #   watchfiles
 apscheduler==3.11.3
     # via python-telegram-bot
 arko-wrapper==0.3.0
     # via paigram
-async-lru==2.4.0
+async-lru==2.5.0
     # via paigram
-asyncmy==0.2.17
+asyncmy==0.3.0
     # via paigram
 attrs==26.1.0
     # via aiohttp
 beautifulsoup4==4.15.0
     # via paigram
-black==26.10.1
+black==26.12.0
     # via paigram
-cachetools==7.2.8
+cachetools==7.3.6
     # via
     #   enkanetwork-py
     #   python-telegram-bot
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -54,11 +56,11 @@ certifi==2026.10.23
     #   sentry-sdk
 cffi==2.1.1 ; platform_python_implementation != 'PyPy'
     # via cryptography
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
-ciso8601==2.3.3
+ciso8601==2.4.1
     # via influxdb-client
-click==8.5.0
+click==8.5.1
     # via
     #   black
     #   uvicorn
@@ -70,13 +72,13 @@ colorlog==6.12.0
     # via paigram
 cryptography==50.0.2
     # via paigram
-enkanetwork-py @ git+https://github.com/PaiGramTeam/EnkaNetwork.py@74f231146585064d61fa2de1227e3d525069abd6
+enkanetwork-py @ git+https://github.com/PaiGramTeam/EnkaNetwork.py@d189dcd021ead80a35f93dac64e547405a454ed4
     # via paigram
 et-xmlfile==2.0.0
     # via openpyxl
-fakeredis==2.40.0
+fakeredis==2.41.0
     # via paigram
-fastapi==0.162.0
+fastapi==0.168.1
     # via paigram
 flaky==3.8.1
     # via paigram
@@ -93,22 +95,29 @@ greenlet==3.5.6
 h11==0.16.0
     # via
     #   httpcore
+    #   httpcore2
     #   uvicorn
 httpcore==1.0.9
     # via
     #   httpx
     #   python-telegram-bot
+httpcore2==2.18.1 ; sys_platform != 'emscripten'
+    # via httpx2
 httptools==0.9.0
     # via uvicorn
 httpx==0.28.1
     # via
     #   paigram
     #   python-telegram-bot
-    #   simnet
-idna==3.20
+httpx2==2.18.1
+    # via simnet
+httpx2-jsfetch==1.0 ; sys_platform == 'emscripten'
+    # via httpx2
+idna==3.22
     # via
     #   anyio
     #   httpx
+    #   httpx2
     #   requests
     #   yarl
 influxdb-client==1.50.0
@@ -117,11 +126,11 @@ iniconfig==2.3.1
     # via pytest
 jinja2==3.1.6
     # via paigram
-lxml==6.1.3
+lxml==6.2.1
     # via paigram
 mako==1.4.3
     # via alembic
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
     # via rich
 markupsafe==3.0.4
     # via
@@ -129,7 +138,7 @@ markupsafe==3.0.4
     #   mako
 mdurl==0.1.2
     # via markdown-it-py
-multidict==7.2.1
+multidict==7.3.0
     # via
     #   aiohttp
     #   yarl
@@ -140,9 +149,9 @@ oauthlib==4.0.1
     # via requests-oauthlib
 openpyxl==3.1.5
     # via paigram
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.1
     # via fastapi
-packaging==26.3
+packaging==26.4
     # via
     #   black
     #   pytest
@@ -150,7 +159,7 @@ pathspec==1.1.1
     # via black
 pillow==13.0.0
     # via paigram
-platformdirs==4.14.3
+platformdirs==4.15.1
     # via black
 playwright==1.58.0
     # via paigram
@@ -166,7 +175,7 @@ pyaes==1.6.1
     # via pyrogram
 pycparser==3.12 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'
     # via cffi
-pydantic==2.14.2
+pydantic==2.14.4
     # via
     #   enkanetwork-py
     #   fastapi
@@ -174,9 +183,9 @@ pydantic==2.14.2
     #   pydantic-settings
     #   simnet
     #   sqlmodel
-pydantic-core==2.50.2
+pydantic-core==2.50.5
     # via pydantic
-pydantic-settings==2.16.2
+pydantic-settings==2.16.4
     # via paigram
 pyee==13.0.1
     # via playwright
@@ -184,7 +193,7 @@ pygments==2.21.0
     # via
     #   pytest
     #   rich
-pyrogram @ git+https://github.com/TeamPGM/pyrogram@2777164749dba028880a11b34e4ab1a05d73708b
+pyrogram @ git+https://github.com/TeamPGM/pyrogram@cdd0860a0db19e9aa14af754a33ed110c5c3f97e
     # via paigram
 pyrotgcrypto==1.2.7
     # via paigram
@@ -192,7 +201,7 @@ pytest==9.2.0
     # via
     #   paigram
     #   pytest-asyncio
-pytest-asyncio==1.4.1.post1
+pytest-asyncio==1.5.0
     # via paigram
 python-dateutil==4.0.0
     # via influxdb-client
@@ -201,17 +210,17 @@ python-dotenv==1.2.4
     #   paigram
     #   pydantic-settings
     #   uvicorn
-python-socks==3.2.1
+python-socks==3.2.2
     # via pyrogram
 python-telegram-bot==22.8
     # via paigram
 pytokens==0.4.1
     # via black
-pyyaml==6.0.3
+pyyaml==6.0.5
     # via uvicorn
-rapidfuzz==3.14.6
+rapidfuzz==3.14.7
     # via thefuzz
-reactivex==6.1.0
+reactivex==6.1.2
     # via influxdb-client
 redis==7.4.1
     # via
@@ -223,28 +232,32 @@ requests-oauthlib==2.0.0
     # via mwclient
 rich==15.0.0
     # via paigram
-sentry-sdk==2.73.0
+sentry-sdk==2.78.0
     # via paigram
-simnet @ git+https://github.com/PaiGramTeam/SIMNet@afb39852a621a8169c85562d4630b0670fd5df3f
+simnet @ git+https://github.com/PaiGramTeam/SIMNet@c7edec449954d703e852d3a4e5a141e9f66497b4
     # via paigram
 smmap==5.0.3
     # via gitdb
 sortedcontainers==2.4.0
     # via fakeredis
-soupsieve==4.0
+soupsieve==4.1.5
     # via beautifulsoup4
-sqlalchemy==2.1.8
+sqlalchemy==2.1.10
     # via
     #   alembic
     #   sqlmodel
-sqlmodel==0.0.48
+sqlmodel==0.0.50
     # via paigram
 starlette==1.10.0
     # via fastapi
 thefuzz==0.22.1
     # via paigram
-tornado==6.6
+tornado==6.6.2
     # via python-telegram-bot
+truststore==0.10.5 ; sys_platform != 'emscripten'
+    # via
+    #   httpcore2
+    #   httpx2
 typing-extensions==4.16.0
     # via
     #   aiocsv
@@ -255,6 +268,7 @@ typing-extensions==4.16.0
     #   arko-wrapper
     #   beautifulsoup4
     #   fastapi
+    #   httpx2
     #   opentelemetry-api
     #   pydantic
     #   pydantic-core
@@ -266,7 +280,7 @@ typing-extensions==4.16.0
     #   sqlmodel
     #   starlette
     #   typing-inspection
-typing-inspection==0.4.4
+typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
@@ -279,14 +293,14 @@ tzlocal==5.4.5
     # via apscheduler
 ujson==6.1.0
     # via paigram
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   influxdb-client
     #   requests
     #   sentry-sdk
-uvicorn==0.54.0
+uvicorn==0.57.0
     # via paigram
-uvloop==0.23.0 ; platform_python_implementation != 'PyPy' and sys_platform != 'cygwin' and sys_platform != 'win32'
+uvloop==0.24.0 ; platform_python_implementation != 'PyPy' and sys_platform != 'cygwin' and sys_platform != 'win32'
     # via uvicorn
 watchfiles==1.3.0
     # via uvicorn
